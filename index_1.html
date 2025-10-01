@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI for Real Estate: The Future of Sales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .kpi-card {
+            background-color: #051923;
+            color: white;
+            border-left: 5px solid #00A6FB;
+        }
+        .flow-line::after {
+            content: '→';
+            font-size: 2rem;
+            color: #0582CA;
+            margin: 0 1rem;
+        }
+        .flow-line:last-child::after {
+            content: '';
+        }
+        .module-card {
+            border-top: 4px solid #00A6FB;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Narrative Plan: 1. Urgency (KPIs) 2. What is Agentic AI (Process Flow) 3. Two Projects (List/Comparison) 4. Investment Breakdown (Bar Chart & Table) 5. ROI (Line & Donut Charts) 6. Proof Point (List) -->
+    <!-- Visualization Choices: KPIs (Big Numbers), Agentic AI (Styled HTML Flow Chart), Modules (Two Side-by-Side Cards), Investment (Stacked Bar Chart for Min/Max Range, Detailed HTML Table), ROI (Line Chart for Trends, Doughnut Chart for Composition), Proof Point (Styled HTML List). NO SVG, NO MERMAID JS used. -->
+    <!-- Chosen Color Palette: Brilliant Blues (#00A6FB, #0582CA, #006494, #003554, #051923) -->
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-900">The Agentic Real Estate Brain (AREB)</h1>
+            <p class="text-slate-600">A Proposal for Next-Generation Sales in Malaysia</p>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <section id="urgency" class="text-center mb-20">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">The Urgent Need for Transformation</h2>
+            <p class="max-w-3xl mx-auto text-slate-600 mb-12 text-lg">In a competitive market, waiting is not a strategy. Agentic AI offers a direct path to immediate, measurable growth by automating workflows and unlocking data-driven insights.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="kpi-card rounded-lg shadow-xl p-8 flex flex-col justify-center items-center">
+                    <span class="text-6xl md:text-7xl font-extrabold text-white">5-20%</span>
+                    <span class="mt-2 text-xl font-semibold text-slate-300">Increase in Sales Commissions</span>
+                </div>
+                <div class="kpi-card rounded-lg shadow-xl p-8 flex flex-col justify-center items-center">
+                    <span class="text-6xl md:text-7xl font-extrabold text-white">30-50%</span>
+                    <span class="mt-2 text-xl font-semibold text-slate-300">Gain in Agent Efficiency</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="what-is-ai" class="mb-20">
+            <div class="bg-white rounded-lg shadow-md p-8">
+                <h2 class="text-3xl font-bold text-center mb-2">What is an Agentic AI?</h2>
+                <p class="text-center text-slate-600 mb-12">It's not just a chatbot. It's an autonomous system that plans, decides, and acts on your behalf. Here's how it works.</p>
+                <div class="flex flex-wrap items-center justify-center text-center">
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Proactive & Customer-Driven</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Autonomous Decision Making</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Semantic Accuracy</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Deep System Integration</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Continuous Learning</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="modules" class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-10">Two Autonomous Projects to Revolutionize Your Agency</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-md p-8 module-card">
+                    <h3 class="text-2xl font-bold mb-4">Project A: External Conversion AI</h3>
+                    <p class="text-slate-600 mb-6">This client-facing AI acts as a 24/7 lead qualification and appointment-setting powerhouse, focusing on **WhatsApp API and email integration**.</p>
+                    <ul class="space-y-4 text-slate-700">
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📞</span><div><strong class="block">Lead Qualification:</strong> Automatically filters high-intent leads, saving agent time.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">💬</span><div><strong class="block">Multi-Channel Engagement:</strong> Seamlessly integrates with WhatsApp & Email for instant, multi-language communication.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📅</span><div><strong class="block">Automated Scheduling:</strong> Manages the entire appointment lifecycle, reducing no-shows.</div></li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-8 module-card">
+                    <h3 class="text-2xl font-bold mb-4">Project B: Internal Transparency AI</h3>
+                    <p class="text-slate-600 mb-6">This internal AI provides complete operational oversight and empowers agents with data, focusing on **CRM and internal database integration**.</p>
+                    <ul class="space-y-4 text-slate-700">
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📊</span><div><strong class="block">Performance Dashboard:</strong> Real-time tracking of sales, commissions, and conversion rates.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">👥</span><div><strong class="block">Intelligent Team Matching:</strong> Assigns the best agent to each lead based on personality and expertise.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📚</span><div><strong class="block">Instant Knowledge Hub:</strong> Gives agents immediate access to sales data, documents, and best practices.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="investment" class="mb-20">
+            <div class="bg-white rounded-lg shadow-md p-8">
+                <h2 class="text-3xl font-bold text-center mb-4">Pilot Project Investment Structure</h2>
+                <p class="text-center text-slate-600 mb-8 max-w-2xl mx-auto">Each project is an autonomous deployment with a fixed cost for the core AI engine and variable costs for integration. This chart illustrates the estimated total investment range for each pilot.</p>
+                <div class="chart-container">
+                    <canvas id="investmentChart"></canvas>
+                </div>
+
+                <h3 class="text-xl font-bold text-center mt-12 mb-4">Detailed Financial Breakdown (USD)</h3>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-slate-200 text-sm">
+                        <thead class="bg-slate-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Component</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Project A (External)</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Project B (Internal)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-slate-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-slate-900">Core AI Engine Deployment (Fixed)</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$50,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$50,000</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-500">Variable Infrastructure & Integration (Min)</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$30,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$15,000</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-500">Variable Infrastructure & Integration (Max)</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$50,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$25,000</td>
+                            </tr>
+                            <tr class="bg-sky-50">
+                                <td class="px-6 py-4 whitespace-nowrap font-bold text-slate-900">TOTAL ESTIMATED RANGE</td>
+                                <td class="px-6 py-4 whitespace-nowrap font-bold text-sky-700">$80,000 - $100,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap font-bold text-sky-700">$65,000 - $75,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="roi" class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-10">Projected Impact & Return on Investment</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-md p-8">
+                    <h3 class="text-xl font-bold text-center mb-4">Projected Revenue Growth</h3>
+                     <p class="text-center text-slate-600 mb-6 text-sm">With agents focused on closing deals instead of admin tasks, a 5-20% increase in commission revenue is a conservative projection over the first 1-2 years.</p>
+                    <div class="chart-container" style="height: 280px;">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-8">
+                    <h3 class="text-xl font-bold text-center mb-4">Agent Time Reallocation</h3>
+                    <p class="text-center text-slate-600 mb-6 text-sm">By automating up to half of their administrative workload, agents can reinvest their time into high-value, client-facing activities that drive sales.</p>
+                    <div class="chart-container" style="height: 280px;">
+                        <canvas id="efficiencyChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dubai-success" class="bg-slate-800 text-white rounded-lg shadow-xl p-10">
+            <h2 class="text-3xl font-bold text-center mb-2">Proof Point: Success in Dubai's High-Stakes Market</h2>
+            <p class="text-center text-slate-300 mb-10">Our deployment in Dubai validated the model, proving essential for capturing a market where over 90% of the population are expatriates.</p>
+             <div class="flex flex-wrap justify-center gap-6 text-center">
+                <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Multi-Language</span>
+                    <span class="text-slate-300 text-sm">Essential for a diverse client base.</span>
+                </div>
+                <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Speed</span>
+                    <span class="text-slate-300 text-sm">Instant, accurate responses win trust.</span>
+                </div>
+                <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Conversion</span>
+                    <span class="text-slate-300 text-sm">Automated scheduling that works.</span>
+                </div>
+                 <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Investor Trust</span>
+                    <span class="text-slate-300 text-sm">Signaled a tech-forward, efficient operation.</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="bg-slate-900 text-white mt-20">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <h3 class="text-2xl font-bold mb-4">Ready to Deploy the Future?</h3>
+            <p class="text-slate-400 mb-6">Let's schedule a deep-dive workshop to scope your first Agentic AI project and define the path to market leadership.</p>
+            <button class="bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-8 rounded-full transition-colors">Schedule a Workshop</button>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const FONT_COLOR = '#334155';
+            const GRID_COLOR = '#e2e8f0';
+            const PALETTE = {
+                blue1: '#00A6FB',
+                blue2: '#0582CA',
+                blue3: '#006494',
+                blue4: '#003554',
+                blue5: '#051923'
+            };
+
+            const tooltipPluginConfig = {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                              return label.join(' ');
+                            }
+                            return label;
+                        }
+                    }
+                }
+            };
+            
+            const wrapLabel = (label, maxLength = 16) => {
+                if (label.length <= maxLength) return label;
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + ' ' + word).trim().length > maxLength) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                }
+                if (currentLine) lines.push(currentLine.trim());
+                return lines;
+            };
+
+            const investmentCtx = document.getElementById('investmentChart');
+            if(investmentCtx) {
+                new Chart(investmentCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: [wrapLabel('Project A: External Client AI'), wrapLabel('Project B: Internal Transparency AI')],
+                        datasets: [
+                            {
+                                label: 'Minimum Estimated Investment',
+                                data: [80000, 65000],
+                                backgroundColor: PALETTE.blue2,
+                                borderColor: PALETTE.blue2,
+                                borderWidth: 1
+                            },
+                            {
+                                label: 'Maximum Estimated Investment',
+                                data: [100000, 75000],
+                                backgroundColor: PALETTE.blue4,
+                                borderColor: PALETTE.blue4,
+                                borderWidth: 1
+                            }
+                        ]
+                    },
+                    options: {
+                        maintainAspectRatio: false,
+                        responsive: true,
+                        plugins: {
+                            ...tooltipPluginConfig,
+                            legend: {
+                                position: 'top',
+                                labels: { color: FONT_COLOR }
+                            },
+                            tooltip: {
+                                ...tooltipPluginConfig.tooltip,
+                                callbacks: {
+                                    ...tooltipPluginConfig.tooltip.callbacks,
+                                    label: function(context) {
+                                        let label = context.dataset.label || '';
+                                        if (label) {
+                                            label += ': ';
+                                        }
+                                        if (context.parsed.y !== null) {
+                                            label += new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 }).format(context.parsed.y);
+                                        }
+                                        return label;
+                                    }
+                                }
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    color: FONT_COLOR,
+                                    callback: function(value) {
+                                        return '$' + value / 1000 + 'k';
+                                    }
+                                },
+                                grid: { color: GRID_COLOR }
+                            },
+                            x: {
+                                ticks: { color: FONT_COLOR, font: { size: 12 } },
+                                grid: { display: false }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const revenueCtx = document.getElementById('revenueChart');
+            if(revenueCtx) {
+                new Chart(revenueCtx, {
+                    type: 'line',
+                    data: {
+                        labels: ['Year 0', 'Year 1', 'Year 2', 'Year 3'],
+                        datasets: [{
+                            label: 'Commission Revenue Growth Index',
+                            data: [100, 112, 125.4, 140.4],
+                            fill: true,
+                            borderColor: PALETTE.blue1,
+                            backgroundColor: 'rgba(0, 166, 251, 0.2)',
+                            tension: 0.3
+                        }]
+                    },
+                    options: {
+                        maintainAspectRatio: false,
+                        responsive: true,
+                        plugins: {
+                            ...tooltipPluginConfig,
+                            legend: { display: false }
+                        },
+                        scales: {
+                           y: {
+                                beginAtZero: false,
+                                ticks: { color: FONT_COLOR },
+                                grid: { color: GRID_COLOR }
+                            },
+                            x: {
+                                ticks: { color: FONT_COLOR },
+                                grid: { display: false }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const efficiencyCtx = document.getElementById('efficiencyChart');
+            if (efficiencyCtx) {
+                new Chart(efficiencyCtx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Time Reinvested in Core Sales', 'Remaining Admin Tasks'],
+                        datasets: [{
+                            label: 'Agent Time Allocation',
+                            data: [40, 60],
+                            backgroundColor: [
+                                PALETTE.blue1,
+                                PALETTE.blue5
+                            ],
+                            borderColor: '#ffffff',
+                            borderWidth: 4,
+                            hoverOffset: 4
+                        }]
+                    },
+                    options: {
+                        maintainAspectRatio: false,
+                        responsive: true,
+                        cutout: '70%',
+                        plugins: {
+                             ...tooltipPluginConfig,
+                             legend: {
+                                position: 'bottom',
+                                labels: {
+                                    color: FONT_COLOR,
+                                    padding: 20
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+<!-- Compliance Confirmation: NO SVG or Mermaid JS used. All graphics rendered via Chart.js (Canvas) or structured HTML/CSS. -->
