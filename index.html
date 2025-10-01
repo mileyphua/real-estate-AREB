@@ -3,231 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agentic AI for Real Estate: A Strategic Deployment Plan</title>
+    <title>Agentic AI for Real Estate: The Future of Sales</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        /* Chosen Color Palette: Professional Neutrals (White/Gray) and Three Core Brand Colors */
-        /* Primary Navy: #1D3557, Secondary Blue: #457B9D, Action Red: #E63946, Background: #FFFFFF */
-        :root {
-            --color-navy: #1D3557;
-            --color-secondary: #457B9D;
-            --color-action: #E63946;
-            --color-bg: #FFFFFF; /* Changed to pure white for higher contrast and professionalism */
-        }
         body {
             font-family: 'Inter', sans-serif;
-            background-color: var(--color-bg);
-            color: var(--color-navy);
-        }
-        .section-header {
-            border-bottom: 4px solid var(--color-secondary);
-            padding-bottom: 0.5rem;
-            margin-bottom: 2rem;
-        }
-        .card-shadow {
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-            border-top: 5px solid var(--color-navy);
-        }
-        .kpi-card {
-            background-color: white;
-            border-left: 6px solid var(--color-action);
-            border-radius: 4px;
+            background-color: #f8fafc;
         }
         .chart-container {
             position: relative;
             width: 100%;
-            max-width: 550px; 
+            max-width: 600px;
             margin-left: auto;
             margin-right: auto;
-            height: 300px; 
-            max-height: 380px;
+            height: 320px;
+            max-height: 400px;
         }
         @media (min-width: 768px) {
             .chart-container {
-                height: 350px;
+                height: 400px;
             }
         }
-        .timeline-item {
-            position: relative;
+        .kpi-card {
+            background-color: #051923;
+            color: white;
+            border-left: 5px solid #00A6FB;
         }
-        .timeline-item::before {
+        .flow-line::after {
+            content: '→';
+            font-size: 2rem;
+            color: #0582CA;
+            margin: 0 1rem;
+        }
+        .flow-line:last-child::after {
             content: '';
-            position: absolute;
-            top: 0;
-            left: -15px;
-            width: 10px;
-            height: 10px;
-            background: var(--color-secondary);
-            border-radius: 50%;
-            border: 2px solid white;
         }
-        .timeline-item:not(:last-child)::after {
-            content: '';
-            position: absolute;
-            top: 10px;
-            left: -10px;
-            width: 2px;
-            height: calc(100% + 20px); 
-            background: var(--color-secondary);
-        }
-        .risk-high {
-            background-color: #E6394620; 
-            color: var(--color-action);
-        }
-        .risk-medium {
-            background-color: #FFC30020;
-            color: #C70039; 
-        }
-        .risk-low {
-            background-color: #457B9D20; 
-            color: var(--color-secondary);
-        }
-        .bg-neutral-light {
-            background-color: #F8F8F8; /* Used for table stripe/background separation */
+        .module-card {
+            border-top: 4px solid #00A6FB;
         }
     </style>
 </head>
-<body class="text-gray-900">
+<body class="bg-slate-50 text-slate-800">
 
-    <header class="bg-white shadow-lg sticky top-0 z-50 border-b-4 border-b-[#E63946]">
-        <nav class="container mx-auto px-8 py-5 flex justify-between items-center">
-            <div class="flex items-center">
-                <span class="text-2xl font-black text-white bg-[#1D3557] px-3 py-1 rounded">AREB</span>
-                <h1 class="text-2xl md:text-3xl font-bold ml-4 text-[#1D3557]">The Agentic Real Estate Brain (AREB)</h1>
-            </div>
-            <p class="hidden md:block text-sm text-[#457B9D] font-semibold">Strategic Proposal: Digital Transformation via Agentic AI</p>
+    <!-- Narrative Plan: 1. Urgency (KPIs) 2. What is Agentic AI (Process Flow) 3. Two Projects (List/Comparison) 4. Investment Breakdown (Bar Chart & Table) 5. ROI (Line & Donut Charts) 6. Proof Point (List) -->
+    <!-- Visualization Choices: KPIs (Big Numbers), Agentic AI (Styled HTML Flow Chart), Modules (Two Side-by-Side Cards), Investment (Stacked Bar Chart for Min/Max Range, Detailed HTML Table), ROI (Line Chart for Trends, Doughnut Chart for Composition), Proof Point (Styled HTML List). NO SVG, NO MERMAID JS used. -->
+    <!-- Chosen Color Palette: Brilliant Blues (#00A6FB, #0582CA, #006494, #003554, #051923) -->
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-900">The Agentic Real Estate Brain (AREB)</h1>
+            <p class="text-slate-600">A Proposal for Next-Generation Sales in Malaysia</p>
         </nav>
     </header>
 
-    <main class="container mx-auto px-8 py-16">
+    <main class="container mx-auto px-6 py-12">
 
-        <!-- SECTION 1: THE STRATEGIC CHALLENGE -->
-        <section id="challenge" class="mb-20">
-            <h2 class="text-3xl font-extrabold section-header text-[#1D3557]">1. The Strategic Challenge: Low Yield on Lead Volume</h2>
-            <p class="max-w-4xl text-gray-700 mb-10 text-lg">Current operating models are constrained by human latency and information overload. We must automate the <strong>Lead-to-Appointment</strong> funnel and empower agents with semantic accuracy through <strong>proactive lead nurturing</strong> to convert higher volumes of leads into signed contracts. This deployment unlocks immediate efficiency and a dramatically **reduced time-to-close**.</p>
-            
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="kpi-card p-6 shadow-md">
-                    <span class="text-sm font-semibold text-gray-600 block">Current Admin Burden</span>
-                    <span class="text-5xl font-extrabold mt-1 text-[#1D3557]">~40%</span>
-                    <span class="text-xs text-gray-500 block">Agent time on non-sales tasks.</span>
+        <section id="urgency" class="text-center mb-20">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">The Urgent Need for Transformation</h2>
+            <p class="max-w-3xl mx-auto text-slate-600 mb-12 text-lg">In a competitive market, waiting is not a strategy. Agentic AI offers a direct path to immediate, measurable growth by automating workflows and unlocking data-driven insights.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="kpi-card rounded-lg shadow-xl p-8 flex flex-col justify-center items-center">
+                    <span class="text-6xl md:text-7xl font-extrabold text-white">5-20%</span>
+                    <span class="mt-2 text-xl font-semibold text-slate-300">Increase in Sales Commissions</span>
                 </div>
-                <div class="kpi-card p-6 shadow-md">
-                    <span class="text-sm font-semibold text-gray-600 block">Lead Qualification Accuracy</span>
-                    <span class="text-5xl font-extrabold mt-1 text-[#1D3557]">65%</span>
-                    <span class="text-xs text-gray-500 block">Manual process often misses high-intent signals.</span>
+                <div class="kpi-card rounded-lg shadow-xl p-8 flex flex-col justify-center items-center">
+                    <span class="text-6xl md:text-7xl font-extrabold text-white">30-50%</span>
+                    <span class="mt-2 text-xl font-semibold text-slate-300">Gain in Agent Efficiency</span>
                 </div>
-                <div class="kpi-card p-6 shadow-md">
-                    <span class="text-sm font-semibold text-gray-600 block">Projected Lead Conversion Lift</span>
-                    <span class="text-5xl font-extrabold mt-1 text-[#E63946]">40%+</span>
-                    <span class="text-xs text-gray-500 block">Real-world benchmark achieved by automating follow-ups.</span>
+            </div>
+        </section>
+
+        <section id="what-is-ai" class="mb-20">
+            <div class="bg-white rounded-lg shadow-md p-8">
+                <h2 class="text-3xl font-bold text-center mb-2">What is an Agentic AI?</h2>
+                <p class="text-center text-slate-600 mb-12">It's not just a chatbot. It's an autonomous system that plans, decides, and acts on your behalf. Here's how it works.</p>
+                <div class="flex flex-wrap items-center justify-center text-center">
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Proactive & Customer-Driven</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Autonomous Decision Making</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Semantic Accuracy</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Deep System Integration</span>
+                    </div>
+                    <div class="flex items-center flow-line flex-col sm:flex-row p-2">
+                        <span class="bg-sky-100 text-sky-800 font-bold py-2 px-4 rounded-full">Continuous Learning</span>
+                    </div>
                 </div>
-                <div class="kpi-card p-6 shadow-md">
-                    <span class="text-sm font-semibold text-gray-600 block">Transaction Closing Speed</span>
-                    <span class="text-5xl font-extrabold mt-1 text-[#E63946]">37% Faster</span>
-                    <span class="text-xs text-gray-500 block">Reduction in 'Days on Market' using AI-driven insights.</span>
+            </div>
+        </section>
+
+        <section id="modules" class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-10">Two Autonomous Projects to Revolutionize Your Agency</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-md p-8 module-card">
+                    <h3 class="text-2xl font-bold mb-4">Project A: External Conversion AI</h3>
+                    <p class="text-slate-600 mb-6">This client-facing AI acts as a 24/7 lead qualification and appointment-setting powerhouse, focusing on **WhatsApp API and email integration**.</p>
+                    <ul class="space-y-4 text-slate-700">
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📞</span><div><strong class="block">Lead Qualification:</strong> Automatically filters high-intent leads, saving agent time.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">💬</span><div><strong class="block">Multi-Channel Engagement:</strong> Seamlessly integrates with WhatsApp & Email for instant, multi-language communication.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📅</span><div><strong class="block">Automated Scheduling:</strong> Manages the entire appointment lifecycle, reducing no-shows.</div></li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-8 module-card">
+                    <h3 class="text-2xl font-bold mb-4">Project B: Internal Transparency AI</h3>
+                    <p class="text-slate-600 mb-6">This internal AI provides complete operational oversight and empowers agents with data, focusing on **CRM and internal database integration**.</p>
+                    <ul class="space-y-4 text-slate-700">
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📊</span><div><strong class="block">Performance Dashboard:</strong> Real-time tracking of sales, commissions, and conversion rates.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">👥</span><div><strong class="block">Intelligent Team Matching:</strong> Assigns the best agent to each lead based on personality and expertise.</div></li>
+                        <li class="flex items-start"><span class="text-sky-500 text-2xl mr-3">📚</span><div><strong class="block">Instant Knowledge Hub:</strong> Gives agents immediate access to sales data, documents, and best practices.</div></li>
+                    </ul>
                 </div>
             </div>
         </section>
         
-        <!-- SECTION 2: THE SOLUTION - AGENTIC MODEL ARCHITECTURE (Updated for Multi-Agent) -->
-        <section id="solution" class="mb-20">
-            <h2 class="text-3xl font-extrabold section-header text-[#1D3557]">2. The Agentic Model: Modular Architecture and Multi-Agent Orchestration (Multi-Agent Support)</h2>
-            <p class="max-w-4xl text-gray-700 mb-10 text-lg">The Agentic AI is a layered system designed for autonomy, leveraging a **Rerouting Agent** to coordinate specialized **Specialized Agents**. This modularity ensures complex queries are handled by the right function (e.g., Legal, Financial, Qualification) and then transferred seamlessly to the next stage in the sales pipeline, creating a fully workable, autonomous agent system.</p>
-            
-            <div class="bg-white p-10 card-shadow rounded-lg">
-                <div class="text-center mb-6">
-                    <h3 class="text-xl font-bold text-[#457B9D]">The AREB Agentic Stack with Expert Routing</h3>
-                    <p class="text-sm text-gray-500">A structured approach to reliable, autonomous execution and functional transfer.</p>
+        <section id="investment" class="mb-20">
+            <div class="bg-white rounded-lg shadow-md p-8">
+                <h2 class="text-3xl font-bold text-center mb-4">Pilot Project Investment Structure</h2>
+                <p class="text-center text-slate-600 mb-8 max-w-2xl mx-auto">Each project is an autonomous deployment with a fixed cost for the core AI engine and variable costs for integration. This chart illustrates the estimated total investment range for each pilot.</p>
+                <div class="chart-container">
+                    <canvas id="investmentChart"></canvas>
                 </div>
 
-                <!-- Styled HTML Pyramid Diagram (NO SVG/MERMAID) -->
-                <div class="flex flex-col items-center">
-                    <div class="w-full max-w-lg bg-[#E63946] text-white p-4 text-center font-bold text-lg rounded-t-lg">
-                        <span class="text-2xl mr-2">3.</span> ACTION & EXECUTION LAYER
-                        <p class="text-xs font-normal">Specialized Agents execute tasks (e.g., Scheduling, Document Generation, CRM Update).</p>
-                    </div>
-                    <div class="w-full max-w-md bg-[#457B9D] text-white p-4 text-center font-bold text-md border-x border-b border-white">
-                        <span class="text-xl mr-2">2.</span> REROUTING & ORCHESTRATION ENGINE (The Brain)
-                        <p class="text-xs font-normal">Directs queries between Specialized Agents (e.g., Qualification &rarr; Financing &rarr; Closing).</p>
-                    </div>
-                    <div class="w-full max-w-sm bg-[#1D3557] text-white p-4 text-center font-bold text-md rounded-b-lg">
-                        <span class="text-xl mr-2">1.</span> DATA & KNOWLEDGE LAYER
-                        <p class="text-xs font-normal">Semantic RAG, CRM Integration, Sales History Database.</p>
-                    </div>
-                </div>
-                <!-- End Pyramid -->
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 mt-8 gap-8">
-                    <div>
-                        <h4 class="text-lg font-bold text-[#1D3557] mb-2">Project A: External Conversion (Client Agents)</h4>
-                        <p class="text-sm text-gray-700">Client-facing system that handles <strong>24/7 hyper-personalized lead qualification and direct appointment setting</strong>. The <strong>Rerouting Agent</strong> ensures seamless hand-off between <strong>Qualification Agent</strong> and the <strong>Scheduling Agent</strong>.</p>
-                    </div>
-                    <div>
-                        <h4 class="text-lg font-bold text-[#1D3557] mb-2">Project B: Internal Transparency (Specialized Agents)</h4>
-                        <p class="text-sm text-gray-700">Agent-facing system providing <strong>real-time performance and instant knowledge</strong>. Agents are supported by specialized <strong>Legal Document Agents</strong> and <strong>Sales Performance Agents</strong> for highly accurate information retrieval.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 3: PROJECT ECONOMICS AND VALUE -->
-        <section id="economics" class="mb-20">
-            <h2 class="text-3xl font-extrabold section-header text-[#1D3557]">3. Project Economics: Investment and Value Realization</h2>
-            <p class="max-w-4xl text-gray-700 mb-10 text-lg">The investment is broken down into fixed Core AI deployment and variable infrastructure costs. Value is realized through compounding conversion lift and reallocation of critical agent time to closing activities.</p>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                
-                <!-- Chart 1: Revenue Lift (Now Percentage Lift) -->
-                <div class="bg-white p-6 card-shadow rounded-lg lg:col-span-2">
-                    <h3 class="text-xl font-bold text-center mb-4 text-[#1D3557]">Projected Lead Conversion Percentage Lift (vs. Baseline)</h3>
-                     <p class="text-center text-gray-600 mb-6 text-sm">Targeting an aggressive 40% lift in conversion rate by Year 3, scaling based on the AI's continuous learning cycle.</p>
-                    <div class="chart-container" style="height: 320px; max-width: 800px;">
-                        <canvas id="revenueChart"></canvas>
-                    </div>
-                </div>
-
-                <!-- Chart 2: Agent Reallocation -->
-                <div class="bg-white p-6 card-shadow rounded-lg">
-                    <h3 class="text-xl font-bold text-center mb-4 text-[#1D3557]">Strategic Time Reallocation</h3>
-                    <p class="text-center text-gray-600 mb-6 text-sm">Percentage of previously administrative time now reinvested in direct sales and client management.</p>
-                    <div class="chart-container" style="height: 320px;">
-                        <canvas id="efficiencyChart"></canvas>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Investment Table -->
-            <div class="mt-12 bg-white card-shadow rounded-lg p-8">
-                <h3 class="text-xl font-bold text-center mb-6 text-[#1D3557]">Detailed Investment Structure (Pilot Phase - USD)</h3>
+                <h3 class="text-xl font-bold text-center mt-12 mb-4">Detailed Financial Breakdown (USD)</h3>
                 <div class="overflow-x-auto">
-                    <table class="min-w-full border-collapse border border-gray-200 text-sm">
-                        <thead class="bg-[#1D3557] text-white">
+                    <table class="min-w-full divide-y divide-slate-200 text-sm">
+                        <thead class="bg-slate-50">
                             <tr>
-                                <th class="px-6 py-3 text-left font-semibold uppercase border border-gray-200">Component</th>
-                                <th class="px-6 py-3 text-left font-semibold uppercase border border-gray-200">Project A (External AI)</th>
-                                <th class="px-6 py-3 text-left font-semibold uppercase border border-gray-200">Project B (Internal AI)</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Component</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Project A (External)</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Project B (Internal)</th>
                             </tr>
                         </thead>
-                        <tbody class="bg-white divide-y divide-gray-200 text-gray-800">
+                        <tbody class="bg-white divide-y divide-slate-200">
                             <tr>
-                                <td class="px-6 py-4 whitespace-nowrap font-semibold border border-gray-200">Core AI Engine (Fixed Charge)</td>
-                                <td class="px-6 py-4 whitespace-nowrap border border-gray-200">$50,000</td>
-                                <td class="px-6 py-4 whitespace-nowrap border border-gray-200">$50,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-slate-900">Core AI Engine Deployment (Fixed)</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$50,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$50,000</td>
                             </tr>
                             <tr>
-                                <td class="px-6 py-4 whitespace-nowrap text-gray-600 border border-gray-200">Integration (API Setup / Data Scoping)</td>
-                                <td class="px-6 py-4 whitespace-nowrap border border-gray-200">Varies: $30,000 - $50,000 (WhatsApp/Email)</td>
-                                <td class="px-6 py-4 whitespace-nowrap border border-gray-200">Varies: $15,000 - $25,000 (CRM/DB)</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-500">Variable Infrastructure & Integration (Min)</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$30,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$15,000</td>
                             </tr>
-                            <tr class="bg-neutral-light">
-                                <td class="px-6 py-4 whitespace-nowrap font-extrabold border border-gray-200 text-[#E63946]">TOTAL ESTIMATED RANGE (Pilot)</td>
-                                <td class="px-6 py-4 whitespace-nowrap font-extrabold border border-gray-200 text-[#1D3557]">$80,000 - $100,000</td>
-                                <td class="px-6 py-4 whitespace-nowrap font-extrabold border border-gray-200 text-[#1D3557]">$65,000 - $75,000</td>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-500">Variable Infrastructure & Integration (Max)</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$50,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-slate-700">$25,000</td>
+                            </tr>
+                            <tr class="bg-sky-50">
+                                <td class="px-6 py-4 whitespace-nowrap font-bold text-slate-900">TOTAL ESTIMATED RANGE</td>
+                                <td class="px-6 py-4 whitespace-nowrap font-bold text-sky-700">$80,000 - $100,000</td>
+                                <td class="px-6 py-4 whitespace-nowrap font-bold text-sky-700">$65,000 - $75,000</td>
                             </tr>
                         </tbody>
                     </table>
@@ -235,72 +170,70 @@
             </div>
         </section>
 
-        <!-- SECTION 4: IMPLEMENTATION ROADMAP AND RISK MITIGATION -->
-        <section id="roadmap" class="mb-20">
-            <h2 class="text-3xl font-extrabold section-header text-[#1D3557]">4. Implementation Roadmap and Risk Mitigation</h2>
-            <p class="max-w-4xl text-gray-700 mb-10 text-lg">A phased 12-week deployment ensures fast realization of value while managing technical complexity and organizational change.</p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Roadmap -->
-                <div class="md:col-span-2 bg-white p-8 card-shadow rounded-lg">
-                    <h3 class="text-xl font-bold mb-6 text-[#1D3557]">Phased Deployment Timeline (12 Weeks)</h3>
-                    <ol class="border-l-2 border-[#457B9D] ml-3 space-y-8">
-                        <li class="timeline-item pl-6">
-                            <h4 class="font-bold text-[#E63946]">Phase I: Discovery & Data Architecture (Weeks 1-3)</h4>
-                            <p class="text-sm text-gray-700">Finalize scope, map existing CRM/API endpoints, establish core data ingestion pipeline (Semantic RAG). <strong>Focus on internal data for Project B first to build the foundational knowledge.</strong></p>
-                        </li>
-                        <li class="timeline-item pl-6">
-                            <h4 class="font-bold text-[#457B9D]">Phase II: Core Engine & Routing Development (Weeks 4-7)</h4>
-                            <p class="text-sm text-gray-700">Develop autonomous planning modules, **implement the Rerouting Agent logic**, and integrate internal data (Project B dashboard).</p>
-                        </li>
-                        <li class="timeline-item pl-6">
-                            <h4 class="font-bold text-[#457B9D]">Phase III: External Integration & Testing (Weeks 8-11)</h4>
-                            <p class="text-sm text-gray-700">Integrate WhatsApp/Email APIs (Project A), conduct sandbox testing with a pilot group. <strong>Verify seamless agent-to-agent transfer (e.g., from Qualification Agent to Closing Agent).</strong></p>
-                        </li>
-                        <li class="timeline-item pl-6">
-                            <h4 class="font-bold text-[#1D3557]">Phase IV: Go-Live & Post-Mortem (Week 12+)</h4>
-                            <p class="text-sm text-gray-700">Full agency rollout, establish continuous learning loops, measure initial KPIs (conversion rate, administrative time saved).</p>
-                        </li>
-                    </ol>
-                </div>
-
-                <!-- Risk Mitigation -->
-                <div class="bg-white p-8 card-shadow rounded-lg">
-                    <h3 class="text-xl font-bold mb-6 text-[#1D3557]">Key Risk Mitigation Matrix</h3>
-                    <div class="space-y-4">
-                        <div class="p-3 rounded-lg risk-high border border-opacity-30">
-                            <p class="font-bold text-sm">Data Privacy & Security (High)</p>
-                            <p class="text-xs">Mitigation: Strict adherence to Malaysian data governance laws; all data tokenized/anonymized at rest. Hosted on private cloud.</p>
-                        </div>
-                        <div class="p-3 rounded-lg risk-medium border border-opacity-30">
-                            <p class="font-bold text-sm">Agent Adoption (Medium)</p>
-                            <p class="text-xs">Mitigation: Integrated change management program with mandatory training; incentives tied to using AI-generated leads.</p>
-                        </div>
-                        <div class="p-3 rounded-lg risk-low border border-opacity-30">
-                            <p class="font-bold text-sm">Model Hallucination (Low)</p>
-                            <p class="text-xs">Mitigation: Enforced Semantic RAG layer to ground all outputs in verified company data and documents, minimizing error.</p>
-                        </div>
+        <section id="roi" class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-10">Projected Impact & Return on Investment</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-md p-8">
+                    <h3 class="text-xl font-bold text-center mb-4">Projected Revenue Growth</h3>
+                     <p class="text-center text-slate-600 mb-6 text-sm">With agents focused on closing deals instead of admin tasks, a 5-20% increase in commission revenue is a conservative projection over the first 1-2 years.</p>
+                    <div class="chart-container" style="height: 280px;">
+                        <canvas id="revenueChart"></canvas>
                     </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-8">
+                    <h3 class="text-xl font-bold text-center mb-4">Agent Time Reallocation</h3>
+                    <p class="text-center text-slate-600 mb-6 text-sm">By automating up to half of their administrative workload, agents can reinvest their time into high-value, client-facing activities that drive sales.</p>
+                    <div class="chart-container" style="height: 280px;">
+                        <canvas id="efficiencyChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dubai-success" class="bg-slate-800 text-white rounded-lg shadow-xl p-10">
+            <h2 class="text-3xl font-bold text-center mb-2">Proof Point: Success in Dubai's High-Stakes Market</h2>
+            <p class="text-center text-slate-300 mb-10">Our deployment in Dubai validated the model, proving essential for capturing a market where over 90% of the population are expatriates.</p>
+             <div class="flex flex-wrap justify-center gap-6 text-center">
+                <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Multi-Language</span>
+                    <span class="text-slate-300 text-sm">Essential for a diverse client base.</span>
+                </div>
+                <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Speed</span>
+                    <span class="text-slate-300 text-sm">Instant, accurate responses win trust.</span>
+                </div>
+                <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Conversion</span>
+                    <span class="text-slate-300 text-sm">Automated scheduling that works.</span>
+                </div>
+                 <div class="bg-slate-700 p-4 rounded-lg w-52">
+                    <span class="text-3xl font-bold block text-sky-400">Investor Trust</span>
+                    <span class="text-slate-300 text-sm">Signaled a tech-forward, efficient operation.</span>
                 </div>
             </div>
         </section>
 
     </main>
     
-    <footer class="bg-[#1D3557] text-white mt-20">
-        <div class="container mx-auto px-8 py-10 text-center">
-            <h3 class="text-2xl font-bold mb-2 text-[#457B9D]">Next Steps: Scoping Workshop</h3>
-            <p class="text-gray-400 mb-6">We propose a one-day discovery session to finalize data architecture requirements and confirm the variable integration costs for your specific CRM and API setup.</p>
-            <button class="bg-[#E63946] hover:bg-red-700 text-white font-bold py-3 px-8 rounded transition-colors text-lg shadow-xl">Initiate Discovery Phase</button>
+    <footer class="bg-slate-900 text-white mt-20">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <h3 class="text-2xl font-bold mb-4">Ready to Deploy the Future?</h3>
+            <p class="text-slate-400 mb-6">Let's schedule a deep-dive workshop to scope your first Agentic AI project and define the path to market leadership.</p>
+            <button class="bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-8 rounded-full transition-colors">Schedule a Workshop</button>
         </div>
     </footer>
     
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            const COLOR_NAVY = '#1D3557';
-            const COLOR_SECONDARY = '#457B9D';
-            const COLOR_ACTION = '#E63946';
-            const GRID_COLOR = '#E0E0E0'; 
+            const FONT_COLOR = '#334155';
+            const GRID_COLOR = '#e2e8f0';
+            const PALETTE = {
+                blue1: '#00A6FB',
+                blue2: '#0582CA',
+                blue3: '#006494',
+                blue4: '#003554',
+                blue5: '#051923'
+            };
 
             const tooltipPluginConfig = {
                 tooltip: {
@@ -334,42 +267,68 @@
                 return lines;
             };
 
-            /* Line Chart: Revenue Projection (UPDATED TO PERCENTAGE LIFT) */
-            const revenueCtx = document.getElementById('revenueChart');
-            if(revenueCtx) {
-                new Chart(revenueCtx, {
-                    type: 'line',
+            const investmentCtx = document.getElementById('investmentChart');
+            if(investmentCtx) {
+                new Chart(investmentCtx, {
+                    type: 'bar',
                     data: {
-                        labels: ['Q1 Initial Deployment', 'Q2 First Impact', 'Q3 Optimization', 'Q4 Stable State', 'Year 2 Projection', 'Year 3 Projection'],
-                        // Data now represents percentage lift over baseline (0% at start)
-                        datasets: [{
-                            label: 'Projected Conversion Lift (%)',
-                            data: [0, 10, 20, 30, 35, 40], // Simulating a lift up to 40%
-                            fill: true,
-                            borderColor: COLOR_ACTION,
-                            backgroundColor: 'rgba(230, 57, 70, 0.1)',
-                            tension: 0.4, 
-                            pointRadius: 4,
-                            pointBackgroundColor: COLOR_ACTION
-                        }]
+                        labels: [wrapLabel('Project A: External Client AI'), wrapLabel('Project B: Internal Transparency AI')],
+                        datasets: [
+                            {
+                                label: 'Minimum Estimated Investment',
+                                data: [80000, 65000],
+                                backgroundColor: PALETTE.blue2,
+                                borderColor: PALETTE.blue2,
+                                borderWidth: 1
+                            },
+                            {
+                                label: 'Maximum Estimated Investment',
+                                data: [100000, 75000],
+                                backgroundColor: PALETTE.blue4,
+                                borderColor: PALETTE.blue4,
+                                borderWidth: 1
+                            }
+                        ]
                     },
                     options: {
                         maintainAspectRatio: false,
                         responsive: true,
                         plugins: {
                             ...tooltipPluginConfig,
-                            legend: { display: true, position: 'top', labels: { color: COLOR_NAVY } }
+                            legend: {
+                                position: 'top',
+                                labels: { color: FONT_COLOR }
+                            },
+                            tooltip: {
+                                ...tooltipPluginConfig.tooltip,
+                                callbacks: {
+                                    ...tooltipPluginConfig.tooltip.callbacks,
+                                    label: function(context) {
+                                        let label = context.dataset.label || '';
+                                        if (label) {
+                                            label += ': ';
+                                        }
+                                        if (context.parsed.y !== null) {
+                                            label += new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 }).format(context.parsed.y);
+                                        }
+                                        return label;
+                                    }
+                                }
+                            }
                         },
                         scales: {
-                           y: {
+                            y: {
                                 beginAtZero: true,
-                                min: 0,
-                                max: 45,
-                                ticks: { color: COLOR_NAVY, callback: (value) => value + '%' },
+                                ticks: {
+                                    color: FONT_COLOR,
+                                    callback: function(value) {
+                                        return '$' + value / 1000 + 'k';
+                                    }
+                                },
                                 grid: { color: GRID_COLOR }
                             },
                             x: {
-                                ticks: { color: COLOR_NAVY, font: { size: 10 } },
+                                ticks: { color: FONT_COLOR, font: { size: 12 } },
                                 grid: { display: false }
                             }
                         }
@@ -377,36 +336,72 @@
                 });
             }
 
-            /* Doughnut Chart: Efficiency Reallocation */
-            const efficiencyCtx = document.getElementById('efficiencyChart');
-            if (efficiencyCtx) {
-                new Chart(efficiencyCtx, {
-                    type: 'doughnut',
+            const revenueCtx = document.getElementById('revenueChart');
+            if(revenueCtx) {
+                new Chart(revenueCtx, {
+                    type: 'line',
                     data: {
-                        labels: [wrapLabel('Reinvested into Client Closing & Strategy'), wrapLabel('Remaining Necessary Administrative Tasks')],
+                        labels: ['Year 0', 'Year 1', 'Year 2', 'Year 3'],
                         datasets: [{
-                            label: 'Agent Time Reallocation',
-                            data: [45, 55],
-                            backgroundColor: [
-                                COLOR_ACTION, 
-                                COLOR_SECONDARY
-                            ],
-                            borderColor: '#ffffff',
-                            borderWidth: 4,
-                            hoverOffset: 8
+                            label: 'Commission Revenue Growth Index',
+                            data: [100, 112, 125.4, 140.4],
+                            fill: true,
+                            borderColor: PALETTE.blue1,
+                            backgroundColor: 'rgba(0, 166, 251, 0.2)',
+                            tension: 0.3
                         }]
                     },
                     options: {
                         maintainAspectRatio: false,
                         responsive: true,
-                        cutout: '75%',
+                        plugins: {
+                            ...tooltipPluginConfig,
+                            legend: { display: false }
+                        },
+                        scales: {
+                           y: {
+                                beginAtZero: false,
+                                ticks: { color: FONT_COLOR },
+                                grid: { color: GRID_COLOR }
+                            },
+                            x: {
+                                ticks: { color: FONT_COLOR },
+                                grid: { display: false }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const efficiencyCtx = document.getElementById('efficiencyChart');
+            if (efficiencyCtx) {
+                new Chart(efficiencyCtx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Time Reinvested in Core Sales', 'Remaining Admin Tasks'],
+                        datasets: [{
+                            label: 'Agent Time Allocation',
+                            data: [40, 60],
+                            backgroundColor: [
+                                PALETTE.blue1,
+                                PALETTE.blue5
+                            ],
+                            borderColor: '#ffffff',
+                            borderWidth: 4,
+                            hoverOffset: 4
+                        }]
+                    },
+                    options: {
+                        maintainAspectRatio: false,
+                        responsive: true,
+                        cutout: '70%',
                         plugins: {
                              ...tooltipPluginConfig,
                              legend: {
                                 position: 'bottom',
                                 labels: {
-                                    color: COLOR_NAVY,
-                                    padding: 15
+                                    color: FONT_COLOR,
+                                    padding: 20
                                 }
                             }
                         }
